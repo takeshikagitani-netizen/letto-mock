@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>IZUMI式 英語コーチング｜「英語が話せる自分」に、3ヶ月で。｜LETTO</title>
+<meta name="description" content="煽らない・否定しない・無理させない、IZUMI式 英語コーチング。あなた専用の学習プランで、3ヶ月で『英語が話せる自分』へ。英検1級・TOEIC955点のコーチが、ひとりひとりに伴走します。無料カウンセリング受付中。">
+<meta property="og:title" content="IZUMI式 英語コーチング｜「英語が話せる自分」に、3ヶ月で。">
+<meta property="og:description" content="煽らない・否定しない・無理させない。あなた専用プランで挫折させない英語コーチング。無料カウンセリング受付中。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --navy:#0d3b5c;
+  --navy-deep:#0a2c45;
+  --navy-mid:#1a5680;
+  /* letto純正トーンに統一（ゴールド廃止→紺系に再マップ） */
+  --gold:#1a5680;
+  --gold-dark:#0d3b5c;
+  --red:#c0392b;
+  --blue-soft:#bcdcf0;
+  --ink:#15212b;
+  --text:#3a4754;
+  --gray:#6b7884;
+  --bg:#ffffff;
+  --bg-soft:#f3f8fc;
+  --bg-blue:#e7f1f9;
+  --line:#e0e7ee;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Noto Sans JP','Yu Gothic','メイリオ',sans-serif;color:var(--text);font-size:16px;line-height:1.9;background:var(--bg);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.serif{font-family:'Noto Serif JP',serif}
+.en{font-family:'Cormorant Garamond',serif;letter-spacing:.04em}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.acc{color:var(--gold-dark)}
+section{position:relative}
+
+/* ---------- header ---------- */
+header{position:fixed;top:0;left:0;width:100%;z-index:100;background:var(--navy);transition:.3s}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;max-width:1180px;margin:0 auto;padding:0 24px}
+.logo{color:#fff;font-weight:900;font-size:21px;letter-spacing:.06em}
+.logo small{display:block;font-size:10px;font-weight:500;letter-spacing:.3em;color:var(--gold);margin-top:2px}
+.nav ul{display:flex;gap:26px;list-style:none;align-items:center}
+.nav ul a{color:#eaf2f8;font-size:14px;font-weight:500;transition:.2s}
+.nav ul a:hover{color:var(--gold)}
+.mobnav{display:none}
+.nav .btn-nav{background:var(--gold);color:#fff;padding:10px 20px;border-radius:4px;font-weight:700;font-size:14px;white-space:nowrap}
+.nav .btn-nav:hover{background:var(--gold-dark);color:#fff}
+.burger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:0;padding:6px}
+.burger span{width:26px;height:2px;background:#fff;transition:.3s}
+
+/* ---------- hero ---------- */
+.hero{padding:128px 0 70px;background:linear-gradient(150deg,#dcecf9 0%,#eff7fc 55%,#ffffff 100%);overflow:hidden}
+.hero .wrap{position:relative}
+.hero .eyebrow{display:inline-block;font-weight:700;color:var(--navy);font-size:14px;letter-spacing:.12em;border:1px solid var(--navy);border-radius:40px;padding:7px 18px;margin-bottom:26px}
+.hero h1{font-weight:900;color:var(--navy);font-size:clamp(34px,6vw,62px);line-height:1.32;letter-spacing:.02em;margin-bottom:8px}
+.hero h1 .mark{position:relative;color:var(--navy-deep)}
+.hero h1 .mark::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:14px;background:var(--blue-soft);opacity:.7;z-index:-1}
+.hero .lead{font-size:clamp(16px,2.2vw,20px);color:var(--ink);font-weight:500;margin:26px 0 38px;line-height:1.95}
+.hero .lead b{color:var(--gold-dark)}
+.hero-cta{display:flex;gap:16px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;border-radius:6px;padding:17px 34px;font-size:16px;transition:.25s;cursor:pointer;border:0}
+.btn-primary{background:var(--navy);color:#fff;box-shadow:0 8px 22px rgba(13,59,92,.32)}
+.btn-primary:hover{background:var(--gold-dark);transform:translateY(-2px)}
+.btn-outline{background:#fff;color:var(--navy);border:1.5px solid var(--navy)}
+.btn-outline:hover{background:var(--navy);color:#fff}
+.badges{display:flex;gap:14px;flex-wrap:wrap;margin-top:46px}
+.badge{background:#fff;border-radius:10px;padding:18px 22px;box-shadow:0 6px 24px rgba(13,59,92,.1);text-align:center;min-width:150px;flex:1}
+.badge .num{font-family:'Cormorant Garamond',serif;font-size:42px;font-weight:600;color:var(--red);line-height:1}
+.badge .num small{font-size:18px;font-weight:600}
+.badge .lbl{font-size:13px;color:var(--gray);margin-top:6px;font-weight:500;letter-spacing:.02em}
+
+/* ---------- section heading ---------- */
+.sec{padding:88px 0}
+.sec-soft{background:var(--bg-soft)}
+.sec-navy{background:var(--navy);color:#eaf2f8}
+.head{text-align:center;margin-bottom:54px}
+.head .en{display:block;color:var(--gold);font-size:18px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;margin-bottom:10px}
+.head h2{font-weight:900;font-size:clamp(25px,4vw,38px);color:var(--navy);line-height:1.45}
+.sec-navy .head h2{color:#fff}
+.head p{margin-top:16px;color:var(--gray)}
+.sec-navy .head p{color:#bcd2e2}
+
+/* ---------- problems ---------- */
+.prob-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;max-width:860px;margin:0 auto 40px}
+.prob{background:#fff;border:1px solid var(--line);border-left:4px solid var(--navy);border-radius:8px;padding:22px 24px;font-weight:500;color:var(--ink);display:flex;gap:12px;align-items:flex-start}
+.prob .q{color:var(--gold-dark);font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:700;line-height:1}
+.prob-foot{text-align:center;font-size:clamp(19px,3vw,26px);font-weight:900;color:var(--navy)}
+.prob-foot .acc{border-bottom:3px solid var(--gold)}
+
+/* ---------- features ---------- */
+.feat{margin-bottom:64px}
+.feat:last-child{margin-bottom:0}
+.feat-ttl{display:flex;align-items:center;gap:16px;margin-bottom:30px}
+.feat-ttl .no{font-family:'Cormorant Garamond',serif;font-size:54px;font-weight:600;color:var(--gold);line-height:.8}
+.feat-ttl h3{font-weight:900;font-size:clamp(20px,3vw,28px);color:var(--navy)}
+.feat-ttl h3 span{display:block;font-size:13px;color:var(--gray);font-weight:500;letter-spacing:.1em;margin-bottom:4px}
+.cards{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px 16px;text-align:center;transition:.25s}
+.card:hover{box-shadow:0 12px 28px rgba(13,59,92,.12);transform:translateY(-4px)}
+.card .ci{width:46px;height:46px;border-radius:50%;background:var(--bg-blue);color:var(--navy);display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-weight:700;font-size:20px;margin:0 auto 14px}
+.card h4{font-size:15px;font-weight:700;color:var(--ink);line-height:1.5;margin-bottom:8px}
+.card p{font-size:12.5px;color:var(--gray);line-height:1.7}
+.cards-3{grid-template-columns:repeat(3,1fr)}
+
+/* ---------- after / result ---------- */
+.after-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.after{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:30px 26px}
+.after .ai{font-family:'Cormorant Garamond',serif;color:var(--gold);font-size:30px;font-weight:700;margin-bottom:10px}
+.after h4{color:#fff;font-size:18px;font-weight:700;margin-bottom:10px;line-height:1.5}
+.after p{color:#c4d6e4;font-size:14px}
+
+/* ---------- voices ---------- */
+.voices{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.voice{background:#fff;border:1px solid var(--line);border-radius:12px;padding:30px;box-shadow:0 4px 18px rgba(13,59,92,.05)}
+.voice .quote{font-family:'Noto Serif JP',serif;font-weight:700;font-size:19px;color:var(--navy);line-height:1.6;margin-bottom:16px;position:relative;padding-top:18px}
+.voice .quote::before{content:"\201C";font-family:'Cormorant Garamond',serif;position:absolute;top:-14px;left:-4px;font-size:60px;color:var(--gold);opacity:.4;line-height:1}
+.voice p{font-size:14px;color:var(--text);line-height:1.85}
+.voice .who{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);font-weight:700;color:var(--ink);font-size:15px}
+.voice .who span{font-weight:500;color:var(--gray);font-size:13px;margin-left:8px}
+
+/* ---------- coach ---------- */
+.coach{display:grid;grid-template-columns:340px 1fr;gap:48px;align-items:center}
+.coach-photo{background:linear-gradient(160deg,var(--navy),var(--navy-mid));border-radius:14px;aspect-ratio:3/4;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#cfe0ed;text-align:center;padding:24px;position:relative;overflow:hidden}
+.coach-photo .en{font-size:30px;color:var(--gold);font-weight:600}
+.coach-photo .ph{font-size:12px;letter-spacing:.1em;border:1px dashed rgba(255,255,255,.35);border-radius:6px;padding:8px 12px;margin-top:18px;color:#9fb8cb}
+.coach-info .role{color:var(--gold-dark);font-weight:700;letter-spacing:.06em;margin-bottom:10px}
+.coach-info h3{font-size:clamp(26px,4vw,36px);font-weight:900;color:var(--navy);line-height:1.2}
+.coach-info h3 .en{display:inline-block;font-size:20px;color:var(--gray);font-weight:500;margin-left:12px}
+.coach-info .catch{font-family:'Noto Serif JP',serif;font-weight:700;font-size:18px;color:var(--ink);margin:18px 0;line-height:1.7}
+.coach-info .desc{font-size:14.5px;color:var(--text);margin-bottom:22px}
+.creds{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+.cred{background:var(--bg-blue);color:var(--navy);font-size:13px;font-weight:700;padding:8px 14px;border-radius:30px}
+.likes{font-size:13px;color:var(--gray);border-left:3px solid var(--gold);padding-left:14px}
+
+/* ---------- flow ---------- */
+.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:900px;margin:0 auto}
+.step{text-align:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:34px 24px;position:relative}
+.step .sn{font-family:'Cormorant Garamond',serif;font-size:50px;font-weight:600;color:var(--gold);line-height:.9}
+.step h4{font-size:18px;font-weight:800;color:var(--navy);margin:10px 0 8px}
+.step p{font-size:13.5px;color:var(--gray)}
+.step:not(:last-child)::after{content:"\2192";position:absolute;right:-22px;top:50%;transform:translateY(-50%);color:var(--gold);font-size:26px;font-weight:700;z-index:2}
+
+/* ---------- apply / CTA band ---------- */
+.cta-band{background:linear-gradient(135deg,var(--navy-deep),var(--navy-mid));color:#fff;text-align:center;padding:80px 0}
+.cta-band h2{font-weight:900;font-size:clamp(26px,4.5vw,40px);line-height:1.4;margin-bottom:16px}
+.cta-band h2 .acc{color:var(--blue-soft)}
+.cta-band p{color:#c8dbea;margin-bottom:34px;font-size:16px}
+.cta-band .hero-cta{justify-content:center}
+.cta-band .btn-outline{background:transparent;color:#fff;border-color:#fff}
+.cta-band .btn-outline:hover{background:#fff;color:var(--navy)}
+.cta-note{margin-top:18px;font-size:12px;color:#8fb0c7}
+
+/* ---------- contact form ---------- */
+.form-box{max-width:640px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:14px;padding:40px}
+.field{margin-bottom:20px}
+.field label{display:block;font-weight:700;color:var(--ink);font-size:14px;margin-bottom:8px}
+.field label .req{color:var(--red);font-size:12px;margin-left:6px}
+.field input,.field select,.field textarea{width:100%;border:1px solid var(--line);border-radius:7px;padding:13px 14px;font-size:15px;font-family:inherit;color:var(--ink);background:var(--bg-soft)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:0;border-color:var(--navy);background:#fff}
+.form-box .btn-primary{width:100%;margin-top:8px}
+.thanks{display:none;text-align:center;padding:30px}
+.thanks .ic{font-size:46px;color:var(--gold)}
+.thanks h3{color:var(--navy);font-size:22px;font-weight:900;margin:12px 0 8px}
+
+/* ---------- footer ---------- */
+footer{background:var(--navy-deep);color:#a9c2d4;padding:54px 0 30px;font-size:13px}
+.foot-top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:24px;border-bottom:1px solid rgba(255,255,255,.12);padding-bottom:26px;margin-bottom:22px}
+.foot-top .logo{font-size:22px}
+.foot-info p{margin-bottom:4px}
+.foot-links a{margin-right:18px;color:#a9c2d4}
+.foot-links a:hover{color:var(--gold)}
+.copy{text-align:center;color:#6f8ba1;font-size:12px;margin-top:18px}
+
+/* ---------- mobile CTA bar ---------- */
+.mbar{display:none;position:fixed;bottom:0;left:0;width:100%;z-index:90;background:#fff;box-shadow:0 -4px 16px rgba(0,0,0,.12);padding:9px 12px;gap:10px}
+.mbar a{flex:1;text-align:center;padding:13px;border-radius:6px;font-weight:700;font-size:14px}
+.mbar .m1{background:#fff;color:var(--navy);border:1.5px solid var(--navy)}
+.mbar .m2{background:var(--gold);color:#fff}
+
+/* ---------- responsive ---------- */
+@media(max-width:900px){
+  .coach{grid-template-columns:1fr;gap:28px}
+  .coach-photo{max-width:300px;margin:0 auto}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .after-grid{grid-template-columns:1fr}
+}
+@media(max-width:768px){
+  .nav ul{display:none}
+  .burger{display:flex}
+  .nav .mobnav{position:fixed;top:68px;right:0;width:240px;background:var(--navy);flex-direction:column;padding:18px;gap:6px;border-radius:0 0 0 10px;box-shadow:-6px 8px 24px rgba(0,0,0,.25)}
+  .nav .mobnav.open{display:flex}
+  .nav .mobnav a{padding:12px 8px;border-bottom:1px solid rgba(255,255,255,.1)}
+  .nav .mobnav .btn-nav{text-align:center;border-bottom:0;margin-top:8px}
+  .prob-grid{grid-template-columns:1fr}
+  .voices{grid-template-columns:1fr}
+  .flow{grid-template-columns:1fr;gap:34px}
+  .step:not(:last-child)::after{content:"\2193";right:50%;top:auto;bottom:-28px;transform:translateX(50%)}
+  .mbar{display:flex}
+  body{padding-bottom:66px}
+  .sec{padding:60px 0}
+  .hero{padding:108px 0 54px}
+}
+@media(max-width:520px){
+  .cards{grid-template-columns:1fr}
+  .badge{min-width:calc(50% - 7px)}
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="nav">
+    <a href="#top" class="logo">LETTO<small>ENGLISH COACHING</small></a>
+    <ul>
+      <li><a href="#problem">こんな悩み</a></li>
+      <li><a href="#feature">特徴</a></li>
+      <li><a href="#voice">受講者の声</a></li>
+      <li><a href="#coach">コーチ紹介</a></li>
+      <li><a href="#flow">受講の流れ</a></li>
+      <li><a href="#apply" class="btn-nav">申し込む</a></li>
+    </ul>
+    <nav class="mobnav" id="mobnav">
+      <a href="#problem">こんな悩み</a>
+      <a href="#feature">特徴</a>
+      <a href="#voice">受講者の声</a>
+      <a href="#coach">コーチ紹介</a>
+      <a href="#flow">受講の流れ</a>
+      <a href="#contact">無料カウンセリング</a>
+      <a href="#apply" class="btn-nav">申し込む</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="メニュー"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <span class="eyebrow">煽らない・否定しない・無理させない</span>
+    <h1 class="serif">「<span class="mark">英語が話せる自分</span>」に、<br>最短<span class="acc">3ヶ月</span>で。</h1>
+    <p class="lead">
+      IZUMI式 英語コーチング。<br>
+      決まった教材を淡々とこなすのではなく、<b>あなた専用の学習プラン</b>で、<br>
+      「話せる」という実感が持てるところまで、ひとりひとりに伴走します。
+    </p>
+    <div class="hero-cta">
+      <a href="#apply" class="btn btn-primary">今すぐ申し込む</a>
+      <a href="#contact" class="btn btn-outline">まずは無料カウンセリング</a>
+    </div>
+    <div class="badges">
+      <div class="badge"><div class="num">100<small>%</small></div><div class="lbl">サポート満足度</div></div>
+      <div class="badge"><div class="num">3<small>ヶ月</small></div><div class="lbl">で効果を実感</div></div>
+      <div class="badge"><div class="num">120<small>%</small></div><div class="lbl">発言率の向上</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section class="sec" id="problem">
+  <div class="wrap">
+    <div class="head">
+      <span class="en">Your Worries</span>
+      <h2>英語、こんなふうに思っていませんか？</h2>
+    </div>
+    <div class="prob-grid">
+      <div class="prob"><span class="q">Q</span>単語は浮かぶのに、いざとなると口から出てこない</div>
+      <div class="prob"><span class="q">Q</span>何から勉強すればいいのか、ずっと分からないままだ</div>
+      <div class="prob"><span class="q">Q</span>何度も参考書を買っては、三日坊主で終わってきた</div>
+      <div class="prob"><span class="q">Q</span>外国人を前にすると、頭が真っ白になってしまう</div>
+    </div>
+    <p class="prob-foot">その思い込み、<span class="acc">3ヶ月で変わります。</span></p>
+  </div>
+</section>
+
+<!-- FEATURE -->
+<section class="sec sec-soft" id="feature">
+  <div class="wrap">
+    <div class="head">
+      <span class="en">The IZUMI Method</span>
+      <h2>あなたに合わせて設計する、<br>IZUMI式 英語コーチング</h2>
+      <p>「100人いれば100通り」。あなただけの学習プランで、挫折させません。</p>
+    </div>
+
+    <div class="feat">
+      <div class="feat-ttl"><span class="no">1</span><h3><span>FEATURE 01</span>あなた専用のオーダーメイド学習</h3></div>
+      <div class="cards">
+        <div class="card"><div class="ci">01</div><h4>あなた専用の教材</h4><p>話せるようになりたい場面に合わせて作成</p></div>
+        <div class="card"><div class="ci">02</div><h4>弱点に絞った個別練習</h4><p>基礎＋あなたの課題をピンポイントで</p></div>
+        <div class="card"><div class="ci">03</div><h4>質の高いセッション</h4><p>発音・会話・メール添削まで対応</p></div>
+        <div class="card"><div class="ci">04</div><h4>成長を見える化</h4><p>毎週データで進捗を確認、意欲が続く</p></div>
+        <div class="card"><div class="ci">05</div><h4>挫折ポイントを克服</h4><p>音声教材で復習し、スキルを定着</p></div>
+      </div>
+    </div>
+
+    <div class="feat">
+      <div class="feat-ttl"><span class="no">2</span><h3><span>FEATURE 02</span>「会話が続く」コミュニケーション設計</h3></div>
+      <div class="cards cards-3">
+        <div class="card"><div class="ci">01</div><h4>「会話が続く」雑談力</h4><p>会話が広がらない理由を解明し、自然な会話力へ</p></div>
+        <div class="card"><div class="ci">02</div><h4>英語的な表現力</h4><p>日本語感覚の誤解を防ぎ、ニュアンスを正確に</p></div>
+        <div class="card"><div class="ci">03</div><h4>グローバルな伝え方</h4><p>相づち・間の取り方など、伝わるマナーまで</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AFTER -->
+<section class="sec sec-navy">
+  <div class="wrap">
+    <div class="head">
+      <span class="en">After 3 Months</span>
+      <h2>受講後、あなたはこう変わります</h2>
+    </div>
+    <div class="after-grid">
+      <div class="after"><div class="ai">01</div><h4>英語を「話せる」実感が持てる</h4><p>単語だけだった人が、エピソードまで英語で伝えられるように。</p></div>
+      <div class="after"><div class="ai">02</div><h4>外国人と物おじせず話せる</h4><p>初対面でも会話のキャッチボールが続くようになる。</p></div>
+      <div class="after"><div class="ai">03</div><h4>英語が「苦痛」から「習慣」へ</h4><p>「ちょっとやろう」と思える。学び続けられる自分になる。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- VOICE -->
+<section class="sec" id="voice">
+  <div class="wrap">
+    <div class="head">
+      <span class="en">Voices</span>
+      <h2>受講された方の声</h2>
+    </div>
+    <div class="voices">
+      <div class="voice">
+        <div class="quote">英語で30分、1対1で会話できたことが、大きな自信に。</div>
+        <p>この3ヶ月で最も大きな変化は、英語を「話せる」と感じられるようになったこと。文法や言い換え練習、LINEクイズが体系的に組まれていて、自然に「伝える力」が育ちました。一人ひとりに合わせた提案と声かけがあるから、結果につながる。</p>
+        <div class="who">河村 佳祐 様<span>会社員</span></div>
+      </div>
+      <div class="voice">
+        <div class="quote">話してみればどうにかなる、と思えるように。コーチが「自信」をくれました。</div>
+        <p>単語しか出てこなかった私が、今では一文だけでなく、そのエピソードまで英語で伝えられるように。どんな小さな進歩も見逃さず励ましてくれたことが、大きな支えに。英語が苦痛ではなくなりました。</p>
+        <div class="who">齋藤 真奈実 様<span>会社員／1歳子育て中</span></div>
+      </div>
+      <div class="voice">
+        <div class="quote">それぞれの勉強法に無駄が一つもなかった。人生のターニングポイント。</div>
+        <p>無理強いせず、私に応じた丁寧なカリキュラムを組んでくれました。自分に自信が持てるようになり、言いたいことが8割英語で伝えられるように。気になった単語はその場で調べるようになり、英語が身近になったことが今一番うれしいです。</p>
+        <div class="who">山内 絵里奈 様<span>育休中→会社員</span></div>
+      </div>
+      <div class="voice">
+        <div class="quote">具体的なゴールに、分かりやすいプランと日々のフォロー。確実に成果が出る学習法。</div>
+        <p>基本的な文法を忘れ、言いたいことが言えなかった私が、コースを通して会話ができるように。お互いがゴールと道順を明確化して進めてくれたので、確実にゴールできました。英語を話すことへの抵抗感が薄くなりました。</p>
+        <div class="who">奥間 貴祐記 様<span>会社員</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COACH -->
+<section class="sec sec-soft" id="coach">
+  <div class="wrap">
+    <div class="head">
+      <span class="en">Your Coach</span>
+      <h2>コーチ紹介</h2>
+    </div>
+    <div class="coach">
+      <div class="coach-photo">
+        <div class="en">Izumi&nbsp;Ota</div>
+        <div class="ph">コーチ写真をここに掲載</div>
+      </div>
+      <div class="coach-info">
+        <div class="role">煽らない・否定しない・無理させない英語コーチ</div>
+        <h3>太田 いずみ<span class="en">Izumi Ota</span></h3>
+        <p class="catch">「英語の勉強法がわからない」を、日本からなくしたい。</p>
+        <p class="desc">辛く苦しい型にはまった勉強ではなく、本人が楽しめる方法を模索する提案が得意。YouTube動画・音声・オリジナルクイズを使った教材作成、1000本ノックなど。本屋の英語コーナーで立ち読みするのが趣味で、これまで研究した英語教材は数百冊以上。自称・英語教材オタク。</p>
+        <div class="creds">
+          <span class="cred">英検1級</span>
+          <span class="cred">TOEIC 955点（L満点）</span>
+          <span class="cred">法政大学 非常勤講師</span>
+          <span class="cred">元 外資系豪華客船 指名率No.1</span>
+          <span class="cred">大手英会話スクール アンケート満点講師</span>
+        </div>
+        <p class="likes">好きなもの：フムス・ファラフェル／コーヒー／海外旅行（行ってよかった国はエクアドルとトルコ）。<br>好きな言葉は「自分に優しく、人にもっと優しく」。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FLOW -->
+<section class="sec" id="flow">
+  <div class="wrap">
+    <div class="head">
+      <span class="en">Flow</span>
+      <h2>ご受講の流れ</h2>
+      <p>まずは無料のカウンセリングから。あなたの「得たい結果」を一緒に整理します。</p>
+    </div>
+    <div class="flow">
+      <div class="step"><div class="sn">1</div><h4>初回無料カウンセリング</h4><p>今のお悩み・目標・課題を丁寧にヒアリングします。</p></div>
+      <div class="step"><div class="sn">2</div><h4>あなた専用プランを提案</h4><p>ゴールまでの道順と最適な学習プランをご提案。</p></div>
+      <div class="step"><div class="sn">3</div><h4>コースを選んでスタート</h4><p>ご予算・ペースに合わせて、無理なく始められます。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- APPLY / CTA -->
+<section class="cta-band" id="apply">
+  <div class="wrap">
+    <h2>3ヶ月で、<span class="acc">英語が話せる自分</span>へ。</h2>
+    <p>「やればできるようになる」を、一緒に体験しませんか。</p>
+    <div class="hero-cta">
+      <a href="#contact" class="btn btn-primary" id="applyBtn">今すぐ申し込む</a>
+      <a href="#contact" class="btn btn-outline">無料で相談する</a>
+    </div>
+    <p class="cta-note">※こちらのお申し込みボタンには、後日 決済システムへのリンクを接続します（本ページは確認用のモックです）。</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="sec sec-soft" id="contact">
+  <div class="wrap">
+    <div class="head">
+      <span class="en">Contact</span>
+      <h2>無料カウンセリング・お問い合わせ</h2>
+      <p>ご質問・ご相談などお気軽にどうぞ。担当より追ってご連絡します。</p>
+    </div>
+    <div class="form-box">
+      <form id="cform" onsubmit="return false;">
+        <div class="field"><label>お名前<span class="req">必須</span></label><input type="text" required placeholder="山田 太郎"></div>
+        <div class="field"><label>メールアドレス<span class="req">必須</span></label><input type="email" required placeholder="example@mail.com"></div>
+        <div class="field"><label>ご希望の内容</label>
+          <select><option>無料カウンセリングを希望</option><option>コースについて相談したい</option><option>料金について知りたい</option><option>その他</option></select>
+        </div>
+        <div class="field"><label>メッセージ</label><textarea rows="4" placeholder="今のお悩みや目標などをお書きください（任意）"></textarea></div>
+        <button type="submit" class="btn btn-primary" id="sendBtn">この内容で送信する</button>
+      </form>
+      <div class="thanks" id="thanks">
+        <div class="ic">✓</div>
+        <h3>送信ありがとうございました</h3>
+        <p>担当・太田より、3営業日以内にご連絡いたします。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <div class="logo">LETTO<small style="display:block;font-size:10px;letter-spacing:.3em;color:var(--gold);margin-top:4px">ENGLISH COACHING</small></div>
+      </div>
+      <div class="foot-info">
+        <p>LETTO株式会社（LETTO Inc.）</p>
+        <p>代表取締役　太田いずみ</p>
+        <p>東京都渋谷区道玄坂1丁目10番8号 渋谷道玄坂東急ビル2F-C</p>
+        <p>事業内容：個人向け英語コーチング／企業向けカスタマイズ英語研修／インバウンド・海外事業コンサルティング</p>
+      </div>
+    </div>
+    <div class="foot-links">
+      <a href="#top">トップへ</a>
+      <a href="#">プライバシーポリシー</a>
+      <a href="#">特定商取引法に関する表記</a>
+      <a href="https://letto.jp" target="_blank" rel="noopener">コーポレートサイト</a>
+    </div>
+    <p class="copy">Copyright © LETTO株式会社 All Rights Reserved.</p>
+  </div>
+</footer>
+
+<!-- MOBILE CTA -->
+<div class="mbar">
+  <a href="#contact" class="m1">無料相談</a>
+  <a href="#apply" class="m2">申し込む</a>
+</div>
+
+<script>
+// hamburger
+var burger=document.getElementById('burger'),mobnav=document.getElementById('mobnav');
+burger.addEventListener('click',function(){mobnav.classList.toggle('open');});
+mobnav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){mobnav.classList.remove('open');});});
+// header shadow on scroll
+window.addEventListener('scroll',function(){document.querySelector('header').style.boxShadow=window.scrollY>20?'0 4px 18px rgba(0,0,0,.18)':'none';});
+// contact form -> thank you
+document.getElementById('cform').addEventListener('submit',function(){
+  var f=this;
+  if(!f.checkValidity()){f.reportValidity();return;}
+  f.style.display='none';
+  document.getElementById('thanks').style.display='block';
+});
+</script>
+</body>
+</html>
